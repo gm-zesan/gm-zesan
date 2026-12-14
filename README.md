@@ -49,16 +49,6 @@ I work across the stack with Laravel, React, Next.js and Python FastAPI, buildin
 | [hr-system-ui](https://github.com/gm-zesan/hr-system-ui) | HR system interface with employees, departments, job positions, skills and work locations | Next.js, React, Tailwind CSS |
 | [6btech](https://github.com/gm-zesan/6btech) | Animated agency landing website | React, TypeScript, Tailwind CSS, GSAP |
 
-### GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=gm-zesan&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gm-zesan&layout=compact&theme=github_dark&hide_border=true&langs_count=6" alt="Top languages" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=gm-zesan&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
-</p>
-
 ### Education
 
 - B.Sc. in Computer Science and Engineering, Green University of Bangladesh (2025)
